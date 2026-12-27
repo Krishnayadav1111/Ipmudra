@@ -306,6 +306,7 @@ export const TEAM_MEMBERS = [
     specialization: "Intellectual Property",
     experience: "2 years",
     avatar: SharikKhanImg,
+    avatarPosition: "50% 12%",
     initials: "SK",
   },
 ];

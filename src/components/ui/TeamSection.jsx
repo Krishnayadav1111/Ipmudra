@@ -66,6 +66,9 @@ const TeamSection = ({ members }) => {
                     >
                       <Avatar
                         src={member.avatar || undefined}
+                        imgProps={{
+                          alt: member.name,
+                        }}
                         sx={{
                           width: 80,
                           height: 80,
@@ -76,6 +79,10 @@ const TeamSection = ({ members }) => {
                           fontWeight: 700,
                           border: "3px solid white",
                           boxShadow: "0 4px 16px rgba(11,31,75,0.2)",
+                          "& img": {
+                            objectFit: "cover",
+                            objectPosition: member.avatarPosition || "50% 18%",
+                          },
                         }}
                       >
                         {!member.avatar && member.initials}
