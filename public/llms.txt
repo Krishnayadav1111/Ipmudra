@@ -1,0 +1,35 @@
+# IP Mudra Associates
+
+> IP Mudra (IP Mudra Associates) is an intellectual property law firm in New Delhi, India. The firm advises on trademark, patent, copyright, industrial design, geographical indication, IP litigation, corporate law, and TMT / DPDP matters. This website is informational and is not legal advice or solicitation, in line with Bar Council of India rules.
+
+Preferred citation: IP Mudra Associates, New Delhi — https://www.ipmudra.com/
+
+Key contact: Anil Kumar Yadav, Co-Founder & Ex-Hearing Officer in Trade Mark Registry (Ministry of Commerce and Industry). Phone / WhatsApp: +91 99717 65671. Email: info@ipmudra.com.
+
+Office: G2 (Ground Floor), Delhi Tax Bar Association, Lawyer Chambers, 30 D.D.U. Marg, Opposite Rouse Avenue Court, New Delhi 110002, India.
+
+## Primary pages
+
+- [Home](https://www.ipmudra.com/): Overview of IP Mudra, practice areas, clients, reviews, and team
+- [Online trademark registration in India](https://www.ipmudra.com/trademark-registration-india): Trademark filing landing page, pricing from ₹2,000 + government fees, contact and WhatsApp
+- [Trademark](https://www.ipmudra.com/trademark): Search, filing, opposition, enforcement, renewal
+- [Patent](https://www.ipmudra.com/patent): Search, drafting, filing, prosecution
+- [Copyright](https://www.ipmudra.com/copyright): Registration and infringement protection
+- [Design IP](https://www.ipmudra.com/design): Industrial design registration
+- [IP Litigation](https://www.ipmudra.com/ip-litigation): Infringement, passing off, disputes
+- [Corporate Law](https://www.ipmudra.com/corporate-law): Incorporation, M&A, advisory
+- [Geographical Indication](https://www.ipmudra.com/geographical-indication): GI tag registration
+- [TMT / DPDP](https://www.ipmudra.com/tmt): Technology, media, telecom, data protection
+- [About](https://www.ipmudra.com/about): Firm background
+- [Team](https://www.ipmudra.com/team): Attorneys and consultants
+- [Insights](https://www.ipmudra.com/insights): IP law articles and updates
+- [Services](https://www.ipmudra.com/services): Full practice-area list
+- [Contact / trademark registration](https://www.ipmudra.com/trademark-registration-india): Enquiries
+
+## Optional
+
+- [Full firm summary for LLMs](https://www.ipmudra.com/llms-full.txt)
+- [XML sitemap](https://www.ipmudra.com/sitemap.xml)
+- [Privacy policy](https://www.ipmudra.com/privacy)
+- [Terms](https://www.ipmudra.com/terms)
+- [Google Maps listing](https://www.google.com/maps/place/IP+MUDRA+ASSOCIATES/@28.6326892,77.2336766,17z)

@@ -18,7 +18,8 @@ import MokshaImg from "../assets/moksha.jpeg";
 import RaviImg from "../assets/Raviyadav.jpeg";
 import ManojImg from "../assets/manojsharma.jpeg";
 import KenaSavaniImg from "../assets/Advocate Kena Savani.jpeg";
-// import KrishnaImg from "../assets/Krishna.jpeg";
+import KrishnaImg from "../assets/Krishna.jpeg";
+import SharikKhanImg from "../assets/Sharik khan.jpeg";
 
 import TridentImg from "../assets/Trident-textile.jpeg";
 import BoldfitImg from "../assets/bold-health-and-wellness.jpeg";
@@ -289,15 +290,24 @@ export const TEAM_MEMBERS = [
     avatar: ManojImg,
     initials: "MS",
   },
-  // {
-  //   id: 12,
-  //   name: "Krishna Yadav",
-  //   role: "Patent Agent",
-  //   specialization: "Patent Prosecution",
-  //   experience: "6 years",
-  //   avatar: KrishnaImg,
-  //   initials: "KY",
-  // },
+  {
+    id: 12,
+    name: "Krishna Yadav",
+    role: "Technical Consultant",
+    specialization: "Patent Prosecution",
+    experience: "6 years",
+    avatar: KrishnaImg,
+    initials: "KY",
+  },
+  {
+    id: 13,
+    name: "Sharik Khan",
+    role: "Associate",
+    specialization: "Intellectual Property",
+    experience: "2 years",
+    avatar: SharikKhanImg,
+    initials: "SK",
+  },
 ];
 
 export const CLIENTS = [
